@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Now — Bharat Combo</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background-color: #fff8f0; padding: 50px; }
+    h1 { color: #ff9933; }
+    button { padding: 15px 25px; font-size: 18px; background: green; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: darkgreen; }
+  </style>
+</head>
+<body>
+  <h1>Order Your Bharat Combo Now!</h1>
+  <p>Click the button below to place your order on WhatsApp.</p>
+  <button onclick="orderNow()">Order Now</button>
+  <script>
+    function orderNow() {
+      const msg = encodeURIComponent('Hello! I want to order the Bharat Combo — 7 items ₹170.');
+      window.location.href = 'https://wa.me/919023595325?text=' + msg;
+    }
+  </script>
+</body>
+</html>
